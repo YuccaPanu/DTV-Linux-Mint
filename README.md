@@ -5,6 +5,8 @@
 *(Suomenkielinen kuvaus alempana / Finnish description below)*
 
 ---
+<img width="1920" height="1080" alt="screenshot" src="https://github.com/user-attachments/assets/96447666-2c15-474e-81c7-c7973c5c3d75" />
+
 
 ## Features (English)
 
@@ -70,3 +72,4 @@ sudo reboot
 ---
 
 *Created by **-J.Panu :)** under the MIT License.*
+
